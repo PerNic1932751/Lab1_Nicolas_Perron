@@ -6,7 +6,7 @@
     <title>Lab1</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styleSheets/style.css">
 </head>
 <body class="d-flex flex-column min-vh-100">
     
@@ -14,8 +14,8 @@
     <nav class="navbar navbar-expand-lg">
         <div class="container-fluid d-flex justify-content-between align-items-center">
             <a class="navbar-brand" href="#">
-                <img src="logo.png" alt="Logo" width="60" height="60" class="d-lg-none">
-                <img src="logo.png" alt="Logo" width="80" height="80" class="d-none d-lg-block">
+                <img src="images/logo.png" alt="Logo" width="60" height="60" class="d-lg-none">
+                <img src="images/logo.png" alt="Logo" width="80" height="80" class="d-none d-lg-block">
             </a>
             
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -25,10 +25,10 @@
             <div class="collapse navbar-collapse flex-grow-1" id="navbarNav">
                 <ul class="navbar-nav d-flex justify-content-evenly w-100">
                     <li class="nav-item">
-                        <a class="nav-link active" href="#option1">Option 1</a>
+                        <a class="nav-link" href="index.html">Acceuil</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#option2">Option 2</a>
+                        <a class="nav-link active" href="blog.html">Blog</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#option3">Option 3</a>
@@ -48,24 +48,73 @@
 
 
 <div class="container-fluid my-4">
-   <img src="background.jpg" class="img-fluid rounded" alt="Blog Banner">
+   <img src="images/background.jpg" class="img-fluid rounded" alt="Blog Banner">
 </div>
 <h1 class="text-center mb-4">Titre du Blog</h1>
 <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minus temporibus qui ex sit minima quis quae explicabo rem culpa aperiam soluta iste quos porro praesentium, voluptatum, est blanditiis hic ipsa! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Possimus rem sunt fugit, architecto amet eius et consequuntur! Vel in numquam facere possimus, ullam ab sequi voluptatum sed obcaecati blanditiis corrupti?</p>
-<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste accusamus esse ex, vitae repellat hic vel veniam, ratione mollitia unde natus voluptas, ut voluptatum nemo possimus dolorum dignissimos? Tenetur, modi! Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit eligendi dolores nisi optio recusandae sint vel veniam harum, commodi nulla iure quae repudiandae porro cupiditate corporis error ipsum molestias? Sequi. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid voluptatem veniam eius esse deserunt eveniet placeat, quos possimus laudantium deleniti in adipisci hic reiciendis ratione, neque corporis amet veritatis cumque. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda atque doloremque recusandae veritatis voluptatum saepe ex temporibus officia, quia illo, molestiae, repudiandae harum facere nesciunt. Ducimus cupiditate facere modi sed!</p>   
-<div class="container d-flex justify-content-center align-items-center" style="min-height: 50vh;">
-  <div class="card" style="width: 300px; height: 300px;">
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste accusamus esse ex, vitae repellat hic vel veniam, ratione mollitia unde natus voluptas, ut voluptatum nemo possimus dolorum dignissimos? Tenetur, modi! Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit eligendi dolores nisi optio recusandae sint vel veniam harum, commodi nulla iure quae repudiandae porro cupiditate corporis error ipsum molestias? Sequi. Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>   
+<div class="container d-flex justify-content-center align-items-center centered-card-container">
+  <div class="card centered-card">
       <div class="card-body d-flex flex-column justify-content-center align-items-center">
-          <h5 class="card-title">Titre</h5>
-          <p class="card-text">Contenu du card</p>
+          <img src="images/background.jpg" class="card-img-top mb-3" alt="Card image cap">
+          <p class="card-text">Caption</p>
       </div>
   </div>
 </div>
-    <main class="flex-grow-1">
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste accusamus esse ex, vitae repellat hic vel veniam, ratione mollitia unde natus voluptas, ut voluptatum nemo possimus dolorum dignissimos? Tenetur, modi! Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit eligendi dolores nisi optio recusandae sint vel veniam harum, commodi nulla iure quae repudiandae porro cupiditate corporis error ipsum molestias? Sequi. Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>   
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste accusamus esse ex, vitae repellat hic vel veniam, ratione mollitia unde natus voluptas, ut voluptatum nemo possimus dolorum dignissimos? Tenetur, modi! Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit eligendi dolores nisi optio recusandae sint vel veniam harum, commodi nulla iure quae repudiandae porro cupiditate corporis error ipsum molestias? Sequi. Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>   
+<h4>Commentaires</h4>
+    <div class="container my-5">
+        <div class="card">
+          <div class="card-body">
+            <form>
+              <div class="mb-3">
+                <textarea class="form-control" id="commentTextarea" rows="4" placeholder="Commentaire ici.." required></textarea>
+              </div>
+              <div class="text-end">
+                <button type="submit" class="btn btn-primary">Submit</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
 
-    </main>
+  <div class="card">
+    <div class="card-body">
 
-    
+      <div class="d-flex mb-4">
+        <div class="flex-shrink-0">
+          <img src="images/defaultIcon.jpg" class="rounded-circle" alt="User Avatar" width="50" height="50">
+        </div>
+        <div class="flex-grow-1 ms-3">
+          <h6 class="mb-1">Oleksandr 2<small class="text-muted">- 2 hours ago</small></h6>
+          <p class="mb-0">Je main kez et je nai pas beaucoup dami</p>
+        </div>
+      </div>
+
+      <div class="d-flex mb-4">
+        <div class="flex-shrink-0">
+          <img src="images/defaultIcon.jpg" class="rounded-circle" alt="User Avatar" width="50" height="50">
+        </div>
+        <div class="flex-grow-1 ms-3">
+          <h6 class="mb-1">Oleksandr <small class="text-muted">- 5 hours ago</small></h6>
+          <p class="mb-0">Je ne suis pas tres bon a dota</p>
+        </div>
+      </div>
+
+      <div class="d-flex">
+        <div class="flex-shrink-0">
+          <img src="images/defaultIcon.jpg" class="rounded-circle" alt="User Avatar" width="50" height="50">
+        </div>
+        <div class="flex-grow-1 ms-3">
+          <h6 class="mb-1">Oleksandr Jr.<small class="text-muted">- 1 day ago</small></h6>
+          <p class="mb-0">Jai fait 35 fautes a ma dictee de francais</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
     <footer class="footer py-4 mt-auto">
         <div class="container">
             <div class="d-flex justify-content-center gap-4 mb-3">
